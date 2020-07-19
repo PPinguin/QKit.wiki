@@ -1,4 +1,3 @@
-# Oval
 
 Element Oval allows to draw circle or ellipse.
 * x: horizontal position
