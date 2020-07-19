@@ -1,3 +1,5 @@
-# QKit - app that allows to combine code and design.
+# QKit wiki
 
-With that app you will get unique experience drawing in new way. Now you need make few taps to create a piece of art.
+Welcome to **QKit** wiki.
+
+There you can find instruction how yo use app and information about commands you can use in project.
