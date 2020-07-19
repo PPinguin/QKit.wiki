@@ -7,5 +7,6 @@ Element Oval allows to draw circle or ellipse.
 * b: starting angle cutting piece of element
 * a: angle of cutting
 
-While you editing element you can miss fields **b** and **a**, then it will be whole ellipse.
-Check box **center** is using to change type of cutting.
+While you editing element you can miss fields _b_ and _a_, then it will be whole ellipse.
+
+Check box _center_ is using to change type of cutting.
