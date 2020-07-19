@@ -1,5 +1,5 @@
 
-Element Oval allows to draw circle or ellipse.
+Element **Oval** allows to draw circle or ellipse.
 * **x** : horizontal position
 * **y** : vertical position
 * **w** : width of element
