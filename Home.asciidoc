@@ -9,6 +9,20 @@ There you can find instruction how yo use app and information about commands you
 
 https://github.com/PPinguin/QKit/wiki/General[General]
 
+
 https://github.com/PPinguin/QKit/wiki/Element[Element] : 
 
 * https://github.com/PPinguin/QKit/wiki/Oval[Oval]
+* https://github.com/PPinguin/QKit/wiki/Rect[Rect]
+* https://github.com/PPinguin/QKit/wiki/Text[Text]
+* https://github.com/PPinguin/QKit/wiki/Line[Line]
+* https://github.com/PPinguin/QKit/wiki/Poly[Poly]
+
+
+https://github.com/PPinguin/QKit/wiki/Action[Action] : 
+
+* https://github.com/PPinguin/QKit/wiki/Rotate[Rotate]
+* https://github.com/PPinguin/QKit/wiki/Move[Move]
+* https://github.com/PPinguin/QKit/wiki/Scale[Scale]
+* https://github.com/PPinguin/QKit/wiki/Skew[Skew]
+* https://github.com/PPinguin/QKit/wiki/Reset[Reset]
