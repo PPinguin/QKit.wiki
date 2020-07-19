@@ -1,4 +1,4 @@
-Element Text is using to draw text.
+Element **Text** is using to draw text.
 * **x** : horizontal position
 * **y** : vertical position
 * **s** : size of text
