@@ -4,8 +4,8 @@
 
 There is 5 actions:
 
-* [Rotate](https://github.com/PPinguin/QKit/wiki/Oval)
-* [Move](https://github.com/PPinguin/QKit/wiki/Rect)
-* [Scale](https://github.com/PPinguin/QKit/wiki/Text)
-* [Skew](https://github.com/PPinguin/QKit/wiki/Line)
-* [Reset](https://github.com/PPinguin/QKit/wiki/Poly)
+* [Rotate](https://github.com/PPinguin/QKit/wiki/Rotate)
+* [Move](https://github.com/PPinguin/QKit/wiki/Move)
+* [Scale](https://github.com/PPinguin/QKit/wiki/Scale)
+* [Skew](https://github.com/PPinguin/QKit/wiki/Skew)
+* [Reset](https://github.com/PPinguin/QKit/wiki/Reset)
