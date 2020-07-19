@@ -1,4 +1,4 @@
-Element Rect allows to draw rectangle.
+Element **Rect** allows to draw rectangle.
 * **x** : horizontal position
 * **y** : vertical position
 * **w** : width of element
